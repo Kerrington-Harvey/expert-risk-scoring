@@ -43,6 +43,8 @@ python risk_scoring_engine.py
 
 ## Visual Report
 
+[View the full risk scoring report (PDF)](risk_scoring_report.html.pdf)
+
 The script generates an interactive HTML report with:
 - Risk tier distribution
 - Top 10 highest risk experts
